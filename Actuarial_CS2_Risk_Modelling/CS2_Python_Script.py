@@ -120,17 +120,20 @@ plt.hist(S, bins=60); plt.xlabel('Annual aggregate loss $000'); plt.title('YLT: 
 plt.axvline(S.mean(), color='r', label='AAL'); plt.legend(); plt.show()
 
 # Panjer recursion: exact aggregate distribution (discretised severity), Poisson frequency
-# Severity discretised in units of 10 ($000): f_j = P(claim in bucket j)
-lam2, span, J = 5, 10, 60
-edges = np.arange(J+1)*span
+# Severity discretised in units of 10 ($000): f[j] = P(j*span <= claim < (j+1)*span),
+# so a claim in bucket j counts as j units (bucket 0 = claims below one span).
+lam2, span, J = 5, 10, 300
+edges = np.arange(J+2)*span
 cdf = stats.lognorm.cdf(edges, s=np.sqrt(sig2), scale=np.exp(mu_s))
 f = np.diff(cdf); f = f/f.sum()
-g = np.zeros(J); g[0] = np.exp(-lam2*(1-f[0]))
-for s in range(1, J):
-    g[s] = sum(lam2*j/s * f[j-1]*g[s-j] for j in range(1, min(s, J-1)+1))
-print('Panjer probabilities sum (truncated grid):', round(g.sum(),4))
-print('P(aggregate = 0):', round(g[0],4), ' theory e^-5 =', round(np.exp(-5),4))
-plt.bar(np.arange(J)*span, g); plt.xlabel('Aggregate loss $000'); plt.title('Panjer aggregate distribution'); plt.show()
+g = np.zeros(J+1); g[0] = np.exp(-lam2*(1-f[0]))
+for s in range(1, J+1):
+    j = np.arange(1, s+1)
+    g[s] = np.sum(lam2*j/s * f[j]*g[s-j])
+print('Panjer probabilities sum (should be ~1):', round(g.sum(),4))
+print('P(aggregate = 0 units):', round(g[0],4),
+      ' (above e^-5 =', round(np.exp(-5),4), 'because claims below one span count as 0)')
+plt.bar(np.arange(J+1)*span, g); plt.xlabel('Aggregate loss $000'); plt.title('Panjer aggregate distribution'); plt.show()
 
 # ## Topic 1.7 — Copulas and dependence
 # Same marginals, different dependence => very different joint extremes.

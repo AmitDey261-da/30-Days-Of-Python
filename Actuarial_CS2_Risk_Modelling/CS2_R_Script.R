@@ -74,16 +74,18 @@ for (rp in c(10, 50, 100, 250))
 hist(Sagg, breaks = 60, xlab = "Annual aggregate loss $000",
      main = "YLT compound Poisson-lognormal"); abline(v = mean(Sagg), col = "red")
 # Panjer recursion (discretised severity, span 10)
-lam2 <- 5; span <- 10; J <- 60
-edges <- (0:J) * span
+# f[j+1] = P(j*span <= claim < (j+1)*span): bucket j counts as j units.
+lam2 <- 5; span <- 10; J <- 300
+edges <- (0:(J+1)) * span
 f <- diff(plnorm(edges, mu_s, sqrt(sig2))); f <- f/sum(f)
-g <- numeric(J); g[1] <- exp(-lam2 * (1 - f[1]))
-for (s in 2:J) {
-  j <- 1:min(s - 1, J - 1)
-  g[s] <- sum(lam2 * j/(s - 1) * f[j] * g[s - j])
+g <- numeric(J+1); g[1] <- exp(-lam2 * (1 - f[1]))   # g[1] = P(S = 0 units)
+for (s in 1:J) {
+  j <- 1:s
+  g[s+1] <- sum(lam2 * j/s * f[j+1] * g[s-j+1])
 }
-cat("Panjer P(S=0)", g[1], "theory", exp(-5), "sum g", sum(g), "\n")
-barplot(g, names.arg = (0:(J-1))*span, xlab = "Aggregate $000",
+cat("Panjer P(S=0 units)", g[1], "(above exp(-5) =", exp(-5),
+    "as claims below one span count as 0) sum g (should be ~1)", sum(g), "\n")
+barplot(g, names.arg = (0:J)*span, xlab = "Aggregate $000",
         main = "Panjer aggregate distribution")
 
 # ---- 1.7 Copulas -----------------------------------------------------
