@@ -1,6 +1,6 @@
 # Data Science Notebooks — A Simple-Words Guide
 
-Welcome! This folder contains **10 Jupyter notebooks** that teach data science step by step,
+Welcome! This folder contains **11 Jupyter notebooks** that teach data science step by step,
 from your very first Pandas table to machine-learning models that predict hurricane losses
 for an insurance company. Everything is explained in simple words, every notebook runs
 from top to bottom, and **no downloads or API keys are needed** — all data is either
@@ -318,6 +318,28 @@ impact. *59 cells.* [Open notebook](10_ML_CAT_Loss_Prediction.ipynb)
 
 **Real work:** rapid loss estimation after landfall, pricing support, reinsurance
 decision support — always alongside, never instead of, vendor CAT models.
+
+### 11 · Python Built-ins Complete — Python's own syntax and functions, start to end
+
+**In one line:** only Python's own syntax and built-in functions — no external
+library needed — explained in simple English with day-to-day life examples.
+
+**You will learn:** variables, comments, indentation, print/input; all built-in
+types (int, float, bool, str, list, tuple, dict, set, frozenset, range, bytes,
+bytearray, complex, None); string/list/tuple/dict/set methods; operators; control
+flow; built-in functions grouped logically (print, len, type, sorted, enumerate,
+zip, map, filter, any, all, and many more); functions, args/kwargs, lambda,
+recursion, scope, decorators, generators; comprehensions; classes and OOP basics
+with dunder methods; exceptions; standard library for daily life (os, sys, pathlib,
+datetime, math, random, statistics, collections, itertools, functools, json, csv,
+re); and file handling. Examples use salary, EMI, shopping, bank interest, job
+tracking and CAT exposure reconciliation. Ends with common mistakes, a cheat
+sheet, and exercises with solutions. *84 cells, all executed.*
+[Open notebook](11_Python_Builtins_Complete.ipynb)
+
+**Real work:** the core Python depth banking and analytics interviews test —
+data structures, functions and standard library for cleaning, reconciliation
+and automation.
 
 ---
 
