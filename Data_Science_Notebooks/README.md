@@ -324,7 +324,7 @@ decision support — always alongside, never instead of, vendor CAT models.
 **In one line:** only Python's own syntax and built-in functions — no external
 library needed — explained in simple English with day-to-day life examples.
 
-**You will learn:** variables, comments, indentation, print/input; all built-in
+**You will learn:** ALL 35 Python keywords plus soft keywords match/case/type/_ (with, def, try, except, finally, raise, yield, async, await, del, assert, global, nonlocal, pass, break, continue and every other keyword, each with day-to-day examples and a complete keyword cheat table); variables, comments, indentation, print/input; all built-in
 types (int, float, bool, str, list, tuple, dict, set, frozenset, range, bytes,
 bytearray, complex, None); string/list/tuple/dict/set methods; operators; control
 flow; built-in functions grouped logically (print, len, type, sorted, enumerate,
@@ -334,7 +334,7 @@ with dunder methods; exceptions; standard library for daily life (os, sys, pathl
 datetime, math, random, statistics, collections, itertools, functools, json, csv,
 re); and file handling. Examples use salary, EMI, shopping, bank interest, job
 tracking and CAT exposure reconciliation. Ends with common mistakes, a cheat
-sheet, and exercises with solutions. *84 cells, all executed.*
+sheet, and exercises with solutions. *114 cells, all executed, 0 errors.*
 [Open notebook](11_Python_Builtins_Complete.ipynb)
 
 **Real work:** the core Python depth banking and analytics interviews test —
