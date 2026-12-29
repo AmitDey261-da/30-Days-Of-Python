@@ -333,8 +333,8 @@ recursion, scope, decorators, generators; comprehensions; classes and OOP basics
 with dunder methods; exceptions; standard library for daily life (os, sys, pathlib,
 datetime, math, random, statistics, collections, itertools, functools, json, csv,
 re); and file handling. Examples use salary, EMI, shopping, bank interest, job
-tracking and CAT exposure reconciliation. Ends with common mistakes, a cheat
-sheet, and exercises with solutions. *114 cells, all executed, 0 errors.*
+tracking and CAT exposure reconciliation. Also includes an exhaustive EVERYTHING ELSE part: all operators incl. walrus/bitwise, string formatting, Decimal/Fraction, slicing/unpacking, iterators/generators, decorators with arguments and functools, typing, dataclasses/namedtuple/Enum, collections, itertools, heapq/bisect, copy/pickle/json, regex, datetime/timezone, pathlib/shutil/glob, subprocess/argparse, logging/unittest/doctest, threading/multiprocessing/asyncio concepts, memory/mutability, LEGB/closures, property/ABC/descriptor/metaclass, import system, exceptions hierarchy and dunder methods. Ends with common mistakes, a cheat
+sheet, and exercises with solutions. *165 cells, all executed, 0 errors.*
 [Open notebook](11_Python_Builtins_Complete.ipynb)
 
 **Real work:** the core Python depth banking and analytics interviews test —
