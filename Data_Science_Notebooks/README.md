@@ -1,6 +1,6 @@
 # Data Science Notebooks — A Simple-Words Guide
 
-Welcome! This folder contains **11 Jupyter notebooks** that teach data science step by step,
+Welcome! This folder contains **12 Jupyter notebooks** that teach data science step by step,
 from your very first Pandas table to machine-learning models that predict hurricane losses
 for an insurance company. Everything is explained in simple words, every notebook runs
 from top to bottom, and **no downloads or API keys are needed** — all data is either
@@ -340,6 +340,34 @@ sheet, and exercises with solutions. *165 cells, all executed, 0 errors.*
 **Real work:** the core Python depth banking and analytics interviews test —
 data structures, functions and standard library for cleaning, reconciliation
 and automation.
+
+
+### 12 · Titanic Deep Dive — Data Analysis & ML, start to end
+
+**In one line:** the complete deep-and-deep analysis of the Titanic dataset (891 passengers,
+`titanic.csv` included in this folder) — every possible way to explore, test, engineer,
+model and explain, in simple English.
+
+**You will learn:** problem framing and data dictionary; data-quality profiling (missing
+values MCAR/MAR/MNAR, duplicates, outliers); univariate, bivariate and multivariate EDA
+(hist/box/violin/KDE, crosstabs, heatmaps, pairplot, Pearson/Spearman correlation);
+statistical tests (chi-square, t-test, Mann-Whitney, ANOVA, Kruskal, effect sizes);
+storytelling (women and children first, class effect, Simpson's paradox check); feature
+engineering every way (title, family size, is-alone, fare per person, deck, ticket prefix,
+age/fare bands, interactions); imputation every way (median, group median, KNN, iterative,
+missing flag); encoding and scaling every way (one-hot, ordinal, target, frequency;
+standard/minmax/robust); honest ML (stratified split, cross-validation, pipelines, leakage);
+13 models compared (logistic, tree, random forest, extra trees, gradient boosting,
+HistGradientBoosting, AdaBoost, SVM, KNN, Naive Bayes, MLP, XGBoost, LightGBM); tuning
+(grid/random/manual), class imbalance, voting/stacking ensembles; metrics deep-dive
+(confusion matrix, precision/recall/F1, ROC/PR curves, calibration, threshold and cost);
+interpretability (odds ratios, permutation importance, SHAP, partial dependence, tree rules);
+error analysis; statsmodels logit; interview talking points, exercises with solutions and a
+master all-possible-ways cheat-sheet. *66 cells, all executed, 0 errors.*
+[Open notebook](12_Titanic_Deep_Dive_Data_Analysis_ML.ipynb)
+
+**Real work:** the exact analyst workflow banking, risk and CAT teams use — profile data,
+segment, test, model, validate honestly, explain clearly.
 
 ---
 
