@@ -1,0 +1,82 @@
+'====================================================================
+' frmSampleProject - Sample Project UserForm
+' CREATE FORM: Name=frmSampleProject Caption="Exposure Analysis Tool"
+' Controls:
+'   Label lblTitle "Exposure Analysis Tool"
+'   TextBox txtFilePath (wide)
+'   CommandButton cmdBrowse "1. Select Excel/CSV File"
+'   CommandButton cmdLoad "2. Load Data"
+'   CommandButton cmdClean "3. Clean Data"
+'   CommandButton cmdAnalyse "4. Summary + Charts"
+'   CommandButton cmdExport "5. Export PDF Report"
+'   CommandButton cmdClose "Close"
+'   Label lblStatus "Ready"
+' Import modSampleProject.bas first. Paste this code in form.
+' Try with sample_data.csv from this folder.
+'====================================================================
+Option Explicit
+
+Private Sub UserForm_Initialize()
+    lblStatus.Caption = "Step 1: Select Excel or CSV file (try sample_data.csv)"
+End Sub
+
+Private Sub cmdBrowse_Click()
+    Dim strPath As Variant
+    strPath = Application.GetOpenFilename( _
+        FileFilter:="Excel/CSV (*.xlsx;*.xlsm;*.csv),*.xlsx;*.xlsm;*.csv", _
+        Title:="Select Excel or CSV file")
+    If strPath = False Then Exit Sub
+    txtFilePath.Value = strPath
+    gstrSampleFile = strPath
+    lblStatus.Caption = "File selected. Click 2. Load Data."
+End Sub
+
+Private Sub cmdLoad_Click()
+    On Error GoTo ErrHandler
+    If Trim(txtFilePath.Value) = "" Then
+        MsgBox "Select a file first.", vbExclamation: Exit Sub
+    End If
+    Application.ScreenUpdating = False
+    LoadFileToSheet txtFilePath.Value
+    Application.ScreenUpdating = True
+    lblStatus.Caption = "Data loaded on Data sheet. Click 3. Clean Data."
+    MsgBox "Data loaded successfully.", vbInformation
+    Exit Sub
+ErrHandler:
+    Application.ScreenUpdating = True
+    MsgBox "Load error: " & Err.Description, vbCritical
+End Sub
+
+Private Sub cmdClean_Click()
+    On Error GoTo ErrHandler
+    CleanSampleData ThisWorkbook.Worksheets("Data")
+    lblStatus.Caption = "Data cleaned. Click 4. Summary + Charts."
+    MsgBox "Cleaning done: trim, state upper, negatives fixed, duplicates removed.", _
+           vbInformation
+    Exit Sub
+ErrHandler:
+    MsgBox "Clean error (load data first?): " & Err.Description, vbCritical
+End Sub
+
+Private Sub cmdAnalyse_Click()
+    On Error GoTo ErrHandler
+    BuildSummaryAndCharts ThisWorkbook.Worksheets("Data")
+    lblStatus.Caption = "Summary + charts ready on Summary sheet."
+    MsgBox "Summary, conditional formatting and charts ready.", vbInformation
+    Exit Sub
+ErrHandler:
+    MsgBox "Analysis error (load data first?): " & Err.Description, vbCritical
+End Sub
+
+Private Sub cmdExport_Click()
+    On Error GoTo ErrHandler
+    ExportSummaryPdf
+    lblStatus.Caption = "PDF exported."
+    Exit Sub
+ErrHandler:
+    MsgBox "Export error: " & Err.Description, vbCritical
+End Sub
+
+Private Sub cmdClose_Click()
+    Unload Me
+End Sub

@@ -1,0 +1,106 @@
+'====================================================================
+' frmMain - Exposure Tool UserForm code
+' CREATE FORM FIRST (see 00_UserForm_Creation_Guide.md):
+'   Form Name=frmMain Caption="Exposure Tool"
+'   Label lblTitle "Your Name:"        TextBox txtName
+'   Label lblState "Select State:"     ComboBox cboState
+'   Label lblPremium "Premium:"        TextBox txtPremium
+'   CheckBox chkIncludeLoss "Include Loss"
+'   Frame fraReportType with OptionButtons optSummary, optDetail
+'   ListBox lstStates (MultiSelect = fmMultiSelectMulti)
+'   Label lblProgress (for progress bar) + Label lblStatus
+'   CommandButton cmdRun "Run Analysis"
+'   CommandButton cmdClose "Close"
+' Then double-click form, delete all, paste this code.
+' Show it from a module:  Sub ShowMain(): frmMain.Show: End Sub
+'====================================================================
+Option Explicit
+
+Private Sub UserForm_Initialize()
+    cboState.List = Array("FL", "TX", "LA", "CA", "OK", "NY")
+    cboState.Value = "FL"
+    lstStates.List = Array("FL", "TX", "LA", "CA", "OK", "NY")
+    optSummary.Value = True
+    chkIncludeLoss.Value = True
+    txtPremium.Value = "100000"
+    lblStatus.Caption = "Ready"
+    lblProgress.Width = 0
+    Me.Caption = "Exposure Tool - Amit"
+End Sub
+
+Private Sub UserForm_Activate()
+    txtName.SetFocus
+End Sub
+
+Private Sub cboState_Change()
+    lblStatus.Caption = "Selected state: " & cboState.Value
+End Sub
+
+Private Sub cmdRun_Click()
+    '--- Validation ---
+    If Trim(txtName.Value) = "" Then
+        MsgBox "Please enter your name.", vbExclamation, "Validation"
+        txtName.SetFocus: Exit Sub
+    End If
+    If Not IsNumeric(txtPremium.Value) Then
+        MsgBox "Premium must be a number.", vbExclamation, "Validation"
+        txtPremium.SetFocus: Exit Sub
+    End If
+    If cboState.Value = "" Then
+        MsgBox "Please select a state.", vbExclamation, "Validation"
+        Exit Sub
+    End If
+
+    '--- Collect multi-select states ---
+    Dim strStates As String, i As Long
+    For i = 0 To lstStates.ListCount - 1
+        If lstStates.Selected(i) Then strStates = strStates & lstStates.List(i) & " "
+    Next i
+    If strStates = "" Then strStates = cboState.Value
+
+    '--- Simulate work with progress ---
+    Dim lngStep As Long
+    For lngStep = 1 To 10
+        UpdateProgress lngStep / 10, "Processing step " & lngStep & " of 10..."
+        Application.Wait Now + TimeValue("00:00:01") / 5
+    Next lngStep
+
+    Dim strReport As String
+    strReport = IIf(optSummary.Value, "Summary", "Detail")
+    MsgBox "Hello " & txtName.Value & vbCrLf & _
+           "State: " & cboState.Value & vbCrLf & _
+           "Selected states: " & strStates & vbCrLf & _
+           "Premium: " & Format(CDbl(txtPremium.Value), "#,##0") & vbCrLf & _
+           "Report: " & strReport & vbCrLf & _
+           "Include loss: " & chkIncludeLoss.Value, _
+           vbInformation, "Analysis Complete"
+    lblStatus.Caption = "Done"
+End Sub
+
+Private Sub UpdateProgress(dblPct As Double, strText As String)
+    ' lblProgress sits inside a Frame/Label background of width 300
+    lblProgress.Width = 300 * dblPct
+    lblProgress.BackColor = RGB(11, 61, 102)
+    lblStatus.Caption = strText
+    Me.Repaint
+    DoEvents
+End Sub
+
+Private Sub cmdClose_Click()
+    Unload Me
+End Sub
+
+Private Sub UserForm_QueryClose(Cancel As Integer, CloseMode As Integer)
+    If CloseMode = vbFormControlMenu Then   ' user clicked X
+        If MsgBox("Close Exposure Tool?", vbYesNo + vbQuestion) = vbNo Then
+            Cancel = True
+        End If
+    End If
+End Sub
+
+Private Sub txtPremium_KeyPress(ByVal KeyAscii As MSForms.ReturnInteger)
+    ' Allow digits, dot, backspace only
+    If InStr("0123456789.", Chr(KeyAscii)) = 0 And KeyAscii <> 8 Then
+        KeyAscii = 0
+    End If
+End Sub

@@ -1,0 +1,86 @@
+# VBA Macro for Excel — Complete Basic to Expert Package
+
+For **Amit Dey**. Simple English. Banking, CAT modelling and exposure-data examples.
+Goal: answer any VBA interview question, basic to very complex, and build professional
+automation in Excel with confidence.
+
+> GitHub cannot store a ready `.xlsm` binary here, so this package gives you all the
+> **code as text files** (`.bas` modules, `.cls` class modules, UserForm code, guides,
+> sample CSV). You import/paste them into Excel once, save as `.xlsm`, and your macro
+> workbook is ready. Steps below.
+
+---
+
+## 1. Folder map
+
+| Folder | What is inside |
+|---|---|
+| `01_Modules` | 12 modules, beginner → expert: basics, ranges, loops, arrays, strings/dates, workbook/file, formatting, formulas/pivot/charts, data analysis, error handling, advanced (API, RegEx, JSON, events, classes, performance), banking/CAT examples. Plus `clsExposureRecord.cls` class module. |
+| `02_UserForms` | Step-by-step UserForm creation guide + code for `frmMain`, `frmFilePicker`, all controls, validation, dynamic controls, modeless forms. |
+| `03_Web_Scraping` | Web scraping guide + `modWebScraping.bas`: WinHttp/XMLHTTP, HTML parsing, tables to sheet, pagination, JSON API GET/POST, cookies, ethics. |
+| `04_SQL_Server` | SQL Server guide + `modSQLServer.bas`: ADODB connection, Recordset, Command, parameters, stored procedures, CRUD, transactions, bulk CSV import. |
+| `05_Sample_Project` | Complete sample project: UserForm button → select Excel/CSV → load, clean, summarise, advanced charts, conditional formatting, export report. Includes `sample_data.csv`. |
+| `06_Interview_QA` | 110 interview questions with answers, basic → very complex, plus cheat sheet. |
+
+## 2. Setup in Excel (do once)
+
+1. Open Excel → **File > Options > Customize Ribbon** → tick **Developer** → OK.
+2. Save your workbook as **Excel Macro-Enabled Workbook (.xlsm)**:
+   File > Save As > type `.xlsm`. (`.xlsx` deletes macros.)
+3. Press **Alt+F11** to open the VBA Editor.
+4. **Import a module:** in VBA Editor, **File > Import File…** → choose a `.bas` file
+   from `01_Modules`. It appears under **Modules**. Same for `.cls` (Class Modules).
+5. **Create a UserForm:** VBA Editor > **Insert > UserForm**. Draw controls from the
+   Toolbox, rename them in the Properties window (F4), double-click the form to open
+   its code window, delete anything there, paste the matching `.frm.txt` code.
+   Full step-by-step in `02_UserForms/00_UserForm_Creation_Guide.md`.
+6. **References** (VBA Editor > Tools > References), tick when needed:
+   - Microsoft ActiveX Data Objects 6.1 Library (SQL Server, early binding)
+   - Microsoft Scripting Runtime (Dictionary, FileSystemObject)
+   - Microsoft HTML Object Library (web scraping HTMLDocument)
+   - Microsoft WinHTTP Services (web scraping)
+   - Microsoft VBScript Regular Expressions 5.5 (RegEx)
+   Code in this package mostly uses **late binding** (`CreateObject`), so it runs
+   even without references. References give IntelliSense while learning.
+7. Run a macro: **Alt+F8**, choose macro, Run. Or place cursor inside a `Sub` in the
+   editor and press **F5**.
+
+## 3. Macro security
+
+- Only enable macros in files you trust. Your own `.xlsm` is fine.
+- File > Options > Trust Center > Trust Center Settings > Macro Settings:
+  choose **Disable all macros with notification** (safe default).
+- Never put real passwords in code. SQL examples use placeholders like
+  `YOUR_SERVER` — replace in your own copy, prefer Windows Authentication.
+
+## 4. Learning roadmap (4 weeks)
+
+- **Week 1:** Modules 01–03. Variables, ranges, loops, conditions. Type every example.
+- **Week 2:** Modules 04–07 + UserForm guide. Arrays, Dictionary, strings, files, formatting. Build `frmMain`.
+- **Week 3:** Modules 08–10 + Sample Project. Pivot, charts, data analysis, error handling. Run the sample project end to end.
+- **Week 4:** Module 11–12, Web Scraping, SQL Server, Interview Q&A. Advanced topics, then revise Q&A aloud.
+
+Daily rule: 1 module, type code yourself, change values, break it, fix it.
+Interview rule: explain *what, why, example* for every answer.
+
+## 5. Object hierarchy (memorise)
+
+```
+Application (Excel)
+ └─ Workbook (.xlsm file)
+     └─ Worksheet (sheet)
+         └─ Range (cells)
+             └─ Cell (single Range)
+UserForm └─ Controls (TextBox, ComboBox, ListBox, CommandButton…)
+```
+
+## 6. Professional rules used in all code here
+
+- `Option Explicit` at top of every module (forces variable declaration).
+- Meaningful names: `wsData`, `lngLastRow`, `strFilePath`, `dblTotalLoss`.
+- Error handler in every important procedure (`On Error GoTo ErrHandler`).
+- Turn off `ScreenUpdating`/`Calculation` for speed, always restore in cleanup.
+- Work with arrays in memory for large data, not cell-by-cell loops.
+- Comment *why*, not only *what*.
+
+Start with `01_Modules/01_Basics.bas`. Good luck, Amit — you will become expert step by step.

@@ -1,0 +1,42 @@
+'====================================================================
+' frmFilePicker - select file, show path, load preview
+' Controls: txtFilePath, cmdBrowse "Browse...", cmdLoad "Load File",
+'           cmdCancel "Cancel", lblStatus
+' Module needs: Public gstrPickedFile As String
+'====================================================================
+Option Explicit
+
+Private Sub cmdBrowse_Click()
+    Dim strPath As Variant
+    strPath = Application.GetOpenFilename( _
+        FileFilter:="Excel/CSV (*.xlsx;*.xlsm;*.csv),*.xlsx;*.xlsm;*.csv,All Files (*.*),*.*", _
+        Title:="Select Excel or CSV file")
+    If strPath = False Then Exit Sub
+    txtFilePath.Value = strPath
+    lblStatus.Caption = "File selected. Click Load File."
+End Sub
+
+Private Sub cmdLoad_Click()
+    If Trim(txtFilePath.Value) = "" Then
+        MsgBox "Please select a file first.", vbExclamation: Exit Sub
+    End If
+    If Dir(txtFilePath.Value) = "" Then
+        MsgBox "File not found.", vbCritical: Exit Sub
+    End If
+    gstrPickedFile = txtFilePath.Value
+    Me.Hide   ' module reads gstrPickedFile, then Unload frmFilePicker
+End Sub
+
+Private Sub cmdCancel_Click()
+    gstrPickedFile = ""
+    Unload Me
+End Sub
+
+'--- Module side example ---
+' Public gstrPickedFile As String
+' Sub PickAndLoad()
+'     frmFilePicker.Show
+'     If gstrPickedFile = "" Then Exit Sub
+'     MsgBox "Loading " & gstrPickedFile
+'     Unload frmFilePicker
+' End Sub
