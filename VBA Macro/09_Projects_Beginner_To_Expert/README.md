@@ -1,4 +1,4 @@
-# VBA Projects — Beginner to Expert (200 Projects)
+# VBA Projects — Beginner to Expert (400 Projects)
 
 For **Amit Dey**. Simplest to most complex. Every project code has detailed comments:
 **WHAT it does, WHY useful, HOW it works step-by-step**, plus inline comments explaining key lines.
@@ -14,8 +14,9 @@ Projects create their own demo sheets. No real files are deleted, no real email 
 SQL / web / Outlook projects are **patterns** with placeholders — replace with your own server/site only where you have permission.
 
 ## Honest count
-This collection contains **200 complete projects** (50 per level), numbered P001-P200 in two batches.
-200 quality explained projects will teach more than thousands of copy-paste snippets.
+This collection contains **400 complete projects**, numbered P001-P400 in four batches:
+Batch 1 P001-P100 (Beginner-Expert), Batch 2 P101-P200, Batch 3 P201-P300 (Advanced/Expert quant, risk, AI), Batch 4 P301-P400 (Data Analysis + AI/ML).
+400 quality explained projects will teach more than thousands of copy-paste snippets.
 
 ## Files
 - `01_Beginner_Projects.bas` — P001-P025
@@ -26,6 +27,10 @@ This collection contains **200 complete projects** (50 per level), numbered P001
 - `06_Intermediate_Projects_2.bas` — P126-P150
 - `07_Advanced_Projects_2.bas` — P151-P175
 - `08_Expert_Projects_2.bas` — P176-P200
+- `09_Advanced_Projects_3.bas` — P201-P250
+- `10_Expert_Projects_3.bas` — P251-P300
+- `11_DataAnalysis_Projects.bas` — P301-P350
+- `12_AI_ML_Projects.bas` — P351-P400
 - `sample_data.csv` — sample data for import projects
 
 ## Beginner (P001-P025) — `01_Beginner_Projects.bas`
@@ -273,8 +278,231 @@ This collection contains **200 complete projects** (50 per level), numbered P001
 
 Learning path Batch 2: Week 5 P101-P125, Week 6 P126-P150, Week 7 P151-P175, Week 8 P176-P200.
 
+### Advanced 3 (P201-P250) — `09_Advanced_Projects_3.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P201 | Vasicek Interest Rate Simulation | Simulates mean-reverting short rates. |
+| P202 | Hull White Pattern | One-factor Hull-White style rate tree pattern. |
+| P203 | Heston Stochastic Volatility Pattern | Simulates price with random volatility. |
+| P204 | SABR Volatility Pattern | SABR implied vol approximation (Hagan). |
+| P205 | Binomial Tree American Option | Prices American put with early exercise. |
+| P206 | Trinomial Tree Option | Three-branch tree option pricing. |
+| P207 | Finite Difference PDE Pattern | Explicit FD grid for Black-Scholes PDE. |
+| P208 | Antithetic Variate Monte Carlo | Variance reduction using mirrored shocks. |
+| P209 | Control Variate Monte Carlo | Uses known-mean control to cut variance. |
+| P210 | Halton Quasi Random Sequence | Low-discrepancy Halton numbers. |
+| P211 | Gaussian Copula Simulation | Correlated defaults/losses via Gaussian copula. |
+| P212 | Student t Copula Pattern | Heavy-tail dependence pattern. |
+| P213 | EVT GPD Tail Fit Pattern | Generalised Pareto tail for extreme losses. |
+| P214 | Peaks Over Threshold Return Level | 100-year return level from GPD. |
+| P215 | Panjer Recursion Aggregate Loss | Aggregate loss distribution by Panjer recursion. |
+| P216 | Compound Poisson Simulation | Frequency x severity aggregate simulation. |
+| P217 | Ruin Probability Simulation | Insurer ruin over 10 years simulation. |
+| P218 | Buhlmann Credibility | Credibility premium Z*experience+(1-Z)*manual. |
+| P219 | GLM Poisson IRLS Pattern | Poisson GLM one IRLS iteration pattern. |
+| P220 | Tweedie Pricing Pattern | Pure premium = frequency x severity (Tweedie). |
+| P221 | Kaplan Meier Survival | Survival curve estimator. |
+| P222 | Cox Proportional Hazards Pattern | Hazard ratio from Cox model pattern. |
+| P223 | Markov Chain Credit Migration | Rating migration matrix power. |
+| P224 | Merton Structural Default | Default probability from asset value model. |
+| P225 | CDS Pricing Pattern | CDS spread from hazard rate pattern. |
+| P226 | Interest Rate Swap Pricing | Fixed vs floating leg valuation. |
+| P227 | Swaption Black Formula | Payer swaption Black-76 price. |
+| P228 | Cap Floor Pricing Pattern | Interest rate cap as strip of caplets. |
+| P229 | FX Option Garman Kohlhagen | FX call with two interest rates. |
+| P230 | Barrier Option Monte Carlo | Down-and-out call simulation. |
+| P231 | Asian Option Monte Carlo | Average-price Asian call. |
+| P232 | Lookback And Digital Options | Lookback max payoff and digital binary. |
+| P233 | Basket Rainbow Option Pattern | Best-of two assets payoff simulation. |
+| P234 | Volatility Smile Fitting | Quadratic smile fit to implied vols. |
+| P235 | Implied Volatility Newton | Solve implied vol by Newton-Raphson. |
+| P236 | Greeks Finite Difference | Delta/gamma/vega by bump-and-reprice. |
+| P237 | Delta Hedging Simulation | Hedge option with stock rebalancing. |
+| P238 | ALM Cashflow Matching | Match asset cashflows to liabilities. |
+| P239 | DV01 Key Rate Duration | DV01 and key-rate sensitivities. |
+| P240 | OAS Pattern | Option-adjusted spread pattern. |
+| P241 | CLO Waterfall Pattern | Tranche waterfall cash allocation. |
+| P242 | Securitisation Tranche Loss | Tranche loss from pool loss attachment/detachment. |
+| P243 | IRRBB EVE NII Shock | Interest rate risk in banking book shocks. |
+| P244 | RAROC Economic Capital | Risk-adjusted return on capital. |
+| P245 | Euler Capital Allocation | Allocate capital by marginal contribution. |
+| P246 | Expected Shortfall Backtest | ES/TVaR from loss array. |
+| P247 | Kupiec VaR Backtest | Tests VaR exception rate. |
+| P248 | GARCH Volatility Forecast | GARCH(1,1) variance recursion. |
+| P249 | Kalman Filter Tracker | Tracks hidden state from noisy observations. |
+| P250 | Bayesian Beta Binomial Update | Posterior default rate updating. |
+
+### Expert 3 (P251-P300) — `10_Expert_Projects_3.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P251 | MCMC Metropolis Sampler | Samples posterior by Metropolis-Hastings. |
+| P252 | Simulated Annealing Optimiser | Global optimisation by annealing. |
+| P253 | Particle Swarm Optimisation | Swarm search for minimum. |
+| P254 | Dynamic Programming Knapsack | 0/1 knapsack DP table. |
+| P255 | Dijkstra Shortest Path | Shortest path in graph. |
+| P256 | EOQ Newsvendor Inventory | Optimal order quantity models. |
+| P257 | Queueing MM1 Model | Waiting time in M/M/1 queue. |
+| P258 | Weibull Reliability | Failure probability Weibull distribution. |
+| P259 | SPC Control Chart Limits | Statistical process control limits. |
+| P260 | DOE Factorial Design | 2-level factorial effects. |
+| P261 | AHP Decision Matrix | Analytic hierarchy process weights. |
+| P262 | TOPSIS Ranking | Multi-criteria ranking by ideal distance. |
+| P263 | Fuzzy Logic Controller | Fuzzy membership and rule output. |
+| P264 | MLP Backprop Neural Net | One hidden layer network training. |
+| P265 | CNN Convolution Toy | 2D convolution filter on pixel grid. |
+| P266 | Transformer Attention Toy | Self-attention weights calculation. |
+| P267 | Q Learning Gridworld | Reinforcement learning Q-table update. |
+| P268 | Huffman Coding Pattern | Variable length prefix codes. |
+| P269 | Sorting Algorithms All | Bubble, selection, insertion sort compare. |
+| P270 | QuickSort Recursive | Recursive quicksort implementation. |
+| P271 | Binary Search And Hash Table | Binary search + simple hash table. |
+| P272 | Stack Queue Linked List Pattern | Stack/queue using arrays pattern. |
+| P273 | Binary Search Tree Pattern | BST insert and inorder traversal pattern. |
+| P274 | Graph BFS DFS | Breadth/depth first traversal. |
+| P275 | Union Find Disjoint Set | Union-find with path compression pattern. |
+| P276 | Fenwick Segment Tree Pattern | Range sum queries fast. |
+| P277 | RSA Toy Encryption | RSA key generation toy example. |
+| P278 | Barcode Code39 Pattern | Code39 barcode pattern encoding. |
+| P279 | Reverse Stress Test | Find shock that breaks capital. |
+| P280 | Regime Switching Model | Two-state Markov regime simulation. |
+| P281 | EWMA Volatility RiskMetrics | Exponentially weighted volatility. |
+| P282 | Particle Filter Pattern | Sequential Monte Carlo tracking pattern. |
+| P283 | Differential Evolution Optimiser | Population-based global optimisation. |
+| P284 | Tabu Search Pattern | Local search with memory tabu list. |
+| P285 | Scheduling Optimisation Pattern | Job sequencing by shortest processing time. |
+| P286 | Six Sigma DPMO Calculator | Defects per million and sigma level. |
+| P287 | Shapley Value Allocation | Fair allocation by marginal contributions. |
+| P288 | FTP Funds Transfer Pricing | Internal bank pricing of deposits/loans. |
+| P289 | Liquidity NSFR Calculator | Net stable funding ratio. |
+| P290 | MBS Prepayment Pattern | Mortgage prepayment CPR pattern. |
+| P291 | Convexity Adjustment Pattern | Futures vs forward rate adjustment. |
+| P292 | Immunisation Duration Convexity | Bond portfolio immunisation check. |
+| P293 | Portfolio Insurance CPPI | Constant proportion portfolio insurance. |
+| P294 | Christoffersen Independence Test | VaR exceptions clustering test pattern. |
+| P295 | Scenario Generator Correlated | Correlated macro scenarios via Cholesky. |
+| P296 | Credibility Bonus Malus | Bonus-malus premium scale pattern. |
+| P297 | GAM Spline Pattern | Smooth effect via spline basis pattern. |
+| P298 | Survival Cox Baseline Pattern | Baseline survival with covariates. |
+| P299 | Aggregate FFT Pattern | FFT aggregate loss concept pattern. |
+| P300 | Capstone Advanced Quant Suite | Menu combining Batch 3 highlights. |
+
+### Data Analysis (P301-P350) — `11_DataAnalysis_Projects.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P301 | EDA Profiler | Profiles columns: count, missing, mean, min, max. |
+| P302 | Missing Value Imputer | Median/mode imputation for missing data. |
+| P303 | Outlier Detector IQR Z MAD | Three outlier methods compared. |
+| P304 | Duplicate Analyser | Counts exact and key duplicates. |
+| P305 | Data Type Inference | Infers numeric/date/text per column. |
+| P306 | Descriptive Stats Full | Mean median mode SD quartiles range. |
+| P307 | Skewness Kurtosis | Distribution shape measures. |
+| P308 | Normality Jarque Bera Test | Tests if data is normal. |
+| P309 | Correlation Pearson Spearman | Linear and rank correlation. |
+| P310 | Crosstab Chi Square Test | Association between two categories. |
+| P311 | ANOVA One Way | Compare means of 3+ groups. |
+| P312 | T Test Paired Unpaired | Mean difference significance. |
+| P313 | Mann Whitney U Test | Non-parametric rank test. |
+| P314 | Proportion Test | Compare two conversion rates. |
+| P315 | Regression Diagnostics Residuals | Residual analysis for regression. |
+| P316 | VIF Multicollinearity | Variance inflation factor check. |
+| P317 | Durbin Watson Autocorrelation | Residual autocorrelation test. |
+| P318 | Seasonality Decomposition | Trend + seasonal + residual split. |
+| P319 | Holt Winters Forecast | Exponential smoothing with trend/season. |
+| P320 | Cohort Retention Analysis | Cohort retention table. |
+| P321 | Funnel Conversion Analysis | Stage-wise conversion drop-off. |
+| P322 | Basket Analysis Apriori Pattern | Association rules support/confidence/lift. |
+| P323 | Geospatial Haversine Distance | Distance between lat/lon points. |
+| P324 | Price Elasticity Demand | Elasticity from price/quantity change. |
+| P325 | Demand Forecast Moving Average | Weighted moving average forecast. |
+| P326 | Churn EDA Pattern | Churn rate by segment analysis. |
+| P327 | Fraud EDA Pattern | Fraud rate by amount band. |
+| P328 | CAT Exposure EDA | TIV concentration by state/coast. |
+| P329 | Loss Triangle EDA | Claims development triangle pattern. |
+| P330 | KPI Tree Decomposition | Revenue = users x conversion x ticket. |
+| P331 | Data Quality Scorecard | DQ score completeness/validity/uniqueness. |
+| P332 | Reconciliation Analytics | Match rate and break ageing. |
+| P333 | Anomaly Dashboard Pattern | Daily anomaly flags with thresholds. |
+| P334 | ABN Test Multiple Variants | Compare 3 variants conversion. |
+| P335 | Uplift Modelling Pattern | Treatment effect by segment. |
+| P336 | Text Frequency Analysis | Word frequency from text. |
+| P337 | Sentiment Lexicon Analysis | Positive/negative word scoring. |
+| P338 | Covariance Matrix Builder | Covariance between assets/features. |
+| P339 | Kendall Tau Pattern | Rank correlation Kendall pattern. |
+| P340 | Heteroscedasticity Pattern | Breusch-Pagan concept check. |
+| P341 | ADF Stationarity Pattern | Unit root test concept. |
+| P342 | Inventory Forecast Safety Stock | Safety stock and reorder point. |
+| P343 | Dashboard Data Model Pattern | Star schema fact/dimension pattern. |
+| P344 | Percentile Benchmarking | Percentile rank benchmarking. |
+| P345 | Index Number Analysis | Price index Laspeyres/Paasche. |
+| P346 | Gini Coefficient Inequality | Income/concentration inequality. |
+| P347 | Survival Churn Kaplan Pattern | Customer survival curve. |
+| P348 | Data Profiling Regex Patterns | Pattern detection email/phone/PAN format. |
+| P349 | Sampling Stratified Random | Stratified sample allocation. |
+| P350 | Capstone Data Analysis Suite | Menu of P301-P349 analysis tools. |
+
+### AI / ML (P351-P400) — `12_AI_ML_Projects.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P351 | Linear Regression Gradient Descent | Fit line by gradient descent. |
+| P352 | Ridge Regression Pattern | L2 regularised regression. |
+| P353 | Lasso Coordinate Pattern | L1 regularisation feature selection. |
+| P354 | Logistic Regression Training | Binary classifier gradient training. |
+| P355 | Softmax Multiclass Pattern | Multi-class probabilities. |
+| P356 | Naive Bayes Gaussian | Probabilistic classifier. |
+| P357 | KNN Classifier Regressor | k-nearest neighbours prediction. |
+| P358 | Decision Tree CART Split | Best split by Gini impurity. |
+| P359 | Random Forest Bagging Pattern | Bagged trees voting pattern. |
+| P360 | Gradient Boosting Stumps | Boosting residuals with stumps. |
+| P361 | AdaBoost Pattern | Adaptive boosting weights. |
+| P362 | SVM Margin Pattern | Support vector machine margin. |
+| P363 | Perceptron Classifier | Single neuron learning rule. |
+| P364 | Autoencoder Toy Pattern | Compress and reconstruct data. |
+| P365 | KMeans Clustering Full | Cluster points by distance to centroids. |
+| P366 | Hierarchical Clustering Pattern | Agglomerative merging dendrogram. |
+| P367 | DBSCAN Density Clustering Pattern | Density-based clusters + noise. |
+| P368 | Gaussian Mixture EM Pattern | Soft clustering EM algorithm. |
+| P369 | PCA Dimensionality Reduction | Principal components variance explained. |
+| P370 | Feature Selection Filter Wrapper | Select best features by correlation. |
+| P371 | Encoding OneHot Target | Categorical encoding methods. |
+| P372 | Scaling Normalisation | Standardise and min-max scale. |
+| P373 | Train Test Split Stratified | Stratified split preserving class ratio. |
+| P374 | Cross Validation KFold | K-fold CV score estimation. |
+| P375 | Hyperparameter Grid Search | Search learning rate/depth grid. |
+| P376 | Metrics Confusion ROC AUC F1 | Classification metrics full set. |
+| P377 | Calibration Platt Scaling | Calibrate predicted probabilities. |
+| P378 | Threshold Optimisation | Best cutoff by business cost. |
+| P379 | SMOTE Imbalance Pattern | Synthetic minority oversampling. |
+| P380 | Collaborative Filtering | User-item recommendation pattern. |
+| P381 | Matrix Factorisation SVD Pattern | Latent factor recommendation. |
+| P382 | NLP Tokeniser Stopwords Stemming | Text preprocessing pipeline. |
+| P383 | Word Embeddings Cosine | Semantic similarity by vectors. |
+| P384 | Chatbot Intent Naive Bayes | Intent classification pattern. |
+| P385 | Image Template Matching | Template matching pixel difference. |
+| P386 | AR Time Series Model | Autoregressive AR(1) forecast. |
+| P387 | LSTM Cell Toy Forward | LSTM gates forward pass toy. |
+| P388 | Genetic Algorithm ML | Evolutionary optimisation for ML. |
+| P389 | Bayesian Optimisation Pattern | Surrogate model hyperparameter search. |
+| P390 | Permutation Importance SHAP Pattern | Model explainability importance. |
+| P391 | Partial Dependence Plot Data | Feature effect curve data. |
+| P392 | Model Drift PSI Monitoring | Population stability index drift. |
+| P393 | MLOps Pattern VBA | Model lifecycle checklist pattern. |
+| P394 | Isolation Forest Pattern | Anomaly isolation concept. |
+| P395 | Association Rule Mining Full | Support confidence lift table. |
+| P396 | Customer Lifetime Value ML Pattern | CLV prediction pattern. |
+| P397 | Credit Scoring Scorecard | Points-based credit scorecard. |
+| P398 | Fraud Detection Rules ML Hybrid | Rules + ML score combined. |
+| P399 | CAT Loss Prediction ML Pattern | ML loss prediction features pattern. |
+| P400 | Capstone AI ML Suite | Menu of P301-P399 DA/AI/ML tools. |
+
+Learning path Batch 3: Weeks 9-10 P201-P300. Batch 4: Week 11 P301-P350 Data Analysis, Week 12 P351-P400 AI/ML.
+
 ## Learning path
 - Week 1: P001-P025 type every project yourself.
 - Week 2: P026-P050, connect each to your CAT/banking work.
 - Week 3: P051-P075, focus P057 SQL, P066 fuzzy, P067 Monte Carlo, P070 AAL/EP.
 - Week 4: P076-P100, build capstone P100 combining everything.
+- Weeks 5-8: P101-P200. Weeks 9-10: P201-P300 advanced quant/risk. Week 11: P301-P350 data analysis. Week 12: P351-P400 AI/ML, capstone P400.
