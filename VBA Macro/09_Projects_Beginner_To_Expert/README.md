@@ -1,4 +1,4 @@
-# VBA Projects — Beginner to Expert (100 Projects)
+# VBA Projects — Beginner to Expert (200 Projects)
 
 For **Amit Dey**. Simplest to most complex. Every project code has detailed comments:
 **WHAT it does, WHY useful, HOW it works step-by-step**, plus inline comments explaining key lines.
@@ -14,14 +14,18 @@ Projects create their own demo sheets. No real files are deleted, no real email 
 SQL / web / Outlook projects are **patterns** with placeholders — replace with your own server/site only where you have permission.
 
 ## Honest count
-This collection contains **100 complete projects** (25 per level), numbered P001-P100.
-100 quality explained projects will teach more than thousands of copy-paste snippets.
+This collection contains **200 complete projects** (50 per level), numbered P001-P200 in two batches.
+200 quality explained projects will teach more than thousands of copy-paste snippets.
 
 ## Files
 - `01_Beginner_Projects.bas` — P001-P025
 - `02_Intermediate_Projects.bas` — P026-P050
 - `03_Advanced_Projects.bas` — P051-P075
 - `04_Expert_Projects.bas` — P076-P100
+- `05_Beginner_Projects_2.bas` — P101-P125
+- `06_Intermediate_Projects_2.bas` — P126-P150
+- `07_Advanced_Projects_2.bas` — P151-P175
+- `08_Expert_Projects_2.bas` — P176-P200
 - `sample_data.csv` — sample data for import projects
 
 ## Beginner (P001-P025) — `01_Beginner_Projects.bas`
@@ -143,6 +147,131 @@ This collection contains **100 complete projects** (25 per level), numbered P001
 | P098 | Genetic Algorithm Optimiser | Evolve solutions to maximise function. |
 | P099 | Neural Network Perceptron VBA | Single neuron train AND gate. |
 | P100 | Capstone Professional Automation System | Complete system blueprint combining all 99 projects. |
+
+
+## Batch 2 (P101-P200) — more projects, new topics
+
+### Beginner 2 (P101-P125) — `05_Beginner_Projects_2.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P101 | Leap Year Checker | Checks if a year is a leap year. |
+| P102 | Prime Number Checker | Checks if a number is prime. |
+| P103 | Factorial Calculator | Calculates n! = 1 x 2 x ... x n. |
+| P104 | Fibonacci Series | Prints first 15 Fibonacci numbers. |
+| P105 | Palindrome Checker | Checks if text reads same forward and backward. |
+| P106 | Vowel And Consonant Counter | Counts vowels and consonants in text. |
+| P107 | Unit Converters | Converts km/miles, kg/pounds, litres/gallons. |
+| P108 | Tip And Bill Splitter | Splits restaurant bill plus tip between people. |
+| P109 | Discount Calculator | Applies slab discount based on purchase amount. |
+| P110 | Marks Percentage And Division | Calculates percentage and division from 5 subjects. |
+| P111 | Multiplication Table | Writes multiplication table of a number. |
+| P112 | Star Pattern Printer | Prints triangle star pattern in cells. |
+| P113 | Reverse String And Words | Reverses a string and reverses word order. |
+| P114 | Word Frequency Simple | Counts how many times each word appears. |
+| P115 | Max Min Average Finder | Finds max, min, average, second max from list. |
+| P116 | Odd Even Sorter | Separates numbers into odd and even lists. |
+| P117 | Alphabet Frequency | Counts each letter A-Z in text. |
+| P118 | Date Adder | Adds days/months/years to a date. |
+| P119 | Working Days Calculator | Counts working days between two dates. |
+| P120 | Countdown To Event | Days/hours left until a target date. |
+| P121 | Simple Interest Calculator | SI = P x R x T / 100. |
+| P122 | Compound Interest Calculator | Year-wise compound growth table. |
+| P123 | Area And Volume Calculators | Area of circle/rectangle/triangle, volume of box. |
+| P124 | Number To Words Simple | Converts number up to 999 into English words. |
+| P125 | Guess The Number Game | Computer picks number, user guesses with hints. |
+
+### Intermediate 2 (P126-P150) — `06_Intermediate_Projects_2.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P126 | Bank Statement Analyser | Summarises credits/debits and closing balance. |
+| P127 | Expense Tracker By Category | Totals expenses per category with share percent. |
+| P128 | Budget Vs Actual Variance | Compares budget and actual with variance percent. |
+| P129 | Inventory Reorder Tracker | Flags items below reorder level. |
+| P130 | Employee Leave Tracker | Calculates leave balance per employee. |
+| P131 | Sales Commission Calculator | Slab commission on sales amount. |
+| P132 | India Income Tax Slab Pattern | Estimates tax using slab pattern (illustrative). |
+| P133 | GST Invoice Generator | Creates invoice with CGST/SGST split. |
+| P134 | Stock Portfolio Tracker Pattern | Profit/loss per holding and total return. |
+| P135 | SIP Goal Calculator | Monthly SIP needed for a future goal. |
+| P136 | Retirement Corpus Calculator | Corpus needed and SIP for retirement. |
+| P137 | Rent Vs Buy Comparison | Compares 10-year rent paid vs EMI paid. |
+| P138 | Break-Even Analysis | Units needed to cover fixed cost. |
+| P139 | ABC Inventory Analysis | Classifies items A/B/C by value share. |
+| P140 | Pareto Analysis | 80/20 analysis of defect causes. |
+| P141 | RFM Customer Analysis | Recency Frequency Monetary scoring. |
+| P142 | NPS Calculator | Net Promoter Score from survey ratings. |
+| P143 | Survey Analyser | Average rating and percent satisfied. |
+| P144 | Sentiment Word Counter | Positive vs negative word sentiment. |
+| P145 | Email List Cleaner | Validates and dedupes email list. |
+| P146 | Indian Mobile Validator | Validates 10-digit mobile starting 6-9. |
+| P147 | PAN Format Validator | Checks PAN format AAAAA9999A (format only). |
+| P148 | IFSC Format Validator | Checks IFSC format AAAA0XXXXXX. |
+| P149 | Cohort Retention Table | Retention percent by signup cohort. |
+| P150 | Churn Risk Flagging | Flags customers inactive 90+ days. |
+
+### Advanced 2 (P151-P175) — `07_Advanced_Projects_2.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P151 | Option Greeks Calculator | Delta/Gamma/Theta/Vega pattern for call option. |
+| P152 | Bond Price YTM Duration | Bond price, duration from cashflows. |
+| P153 | Yield Curve Interpolation | Linear interpolation of yield for any maturity. |
+| P154 | Portfolio Variance Covariance | Two-asset portfolio risk. |
+| P155 | Sharpe Ratio Calculator | Risk-adjusted return of portfolio. |
+| P156 | Efficient Frontier Random Portfolios | Random weights, return vs risk scatter data. |
+| P157 | Loan Default Probability | Logistic PD from borrower features. |
+| P158 | Insurance Frequency Severity Pricing | Pure premium = frequency x severity. |
+| P159 | Chain Ladder Reserving | Projects ultimate claims from triangle. |
+| P160 | Bornhuetter Ferguson Method | Ultimate = actual + expected unreported. |
+| P161 | Exposure Curve And PML | Loss ratio at return periods, PML estimate. |
+| P162 | Deductible Limit Loss Calculator | Ground-up to insurer loss after deductible/limit. |
+| P163 | Reinstatement Premium Calculator | Premium to reinstate reinsurance limit after loss. |
+| P164 | Hurricane Wind Damage Function | Damage ratio rises with wind speed cubed pattern. |
+| P165 | Flood Depth Damage Calculator | Damage by water depth in feet. |
+| P166 | Earthquake Magnitude Energy | Energy release grows 31.6x per magnitude. |
+| P167 | Climate Scenario Loss Uplift | Applies climate uplift factors to AAL. |
+| P168 | Carbon Footprint Calculator | CO2 from electricity, travel, fuel. |
+| P169 | AB Test Significance | Two-proportion z-test for conversion. |
+| P170 | Chi Square Test VBA | Independence test for contingency table. |
+| P171 | One Way ANOVA VBA | Compares means of 3 groups. |
+| P172 | Correlation Matrix Builder | Pairwise correlation of 3 variables. |
+| P173 | PCA Power Iteration Pattern | First principal component direction pattern. |
+| P174 | Gradient Descent Optimiser | Minimises quadratic function step by step. |
+| P175 | Bootstrap Confidence Interval | Resamples data to estimate mean uncertainty. |
+
+### Expert 2 (P176-P200) — `08_Expert_Projects_2.bas`
+
+| No | Project | What it does |
+|---|---|---|
+| P176 | MA Crossover Backtest | Buy when fast MA crosses above slow MA. |
+| P177 | RSI And MACD Calculator | Momentum indicators from price series. |
+| P178 | Candlestick Pattern Detector | Detects doji, hammer, engulfing patterns. |
+| P179 | Order Book Simulator | Matches buy/sell orders at best prices. |
+| P180 | Market Making Simulator | Quotes bid/ask spread and earns spread. |
+| P181 | Credit VaR Portfolio | Expected loss and unexpected loss pattern. |
+| P182 | Operational Risk LDA Pattern | Frequency x severity loss distribution aggregate. |
+| P183 | Liquidity Coverage Ratio | LCR = HQLA / net cash outflows 30 days. |
+| P184 | Capital Adequacy Ratio | CAR = capital / risk weighted assets. |
+| P185 | IFRS17 CSM Simplified Pattern | Contractual service margin release pattern. |
+| P186 | Solvency II SCR Pattern | Aggregates risk modules with correlation. |
+| P187 | Reinsurance Optimisation Pattern | Tests retentions for best net result. |
+| P188 | Cat Bond Pricing Pattern | Coupon = risk-free + expected loss multiple. |
+| P189 | Parametric Insurance Trigger | Payout by wind speed trigger, no loss adjustment. |
+| P190 | Telematics Driving Score | Score from speed, braking, night driving. |
+| P191 | Anomaly Detection ZScore IQR | Flags outliers by z-score and IQR. |
+| P192 | Recommendation Cosine Similarity | Recommends similar items by vector similarity. |
+| P193 | TF IDF Text Mining Pattern | Term frequency inverse document frequency. |
+| P194 | Rule Based Chatbot VBA | Answers questions by keyword matching. |
+| P195 | Sudoku Solver Backtracking | Solves Sudoku by recursion and backtracking. |
+| P196 | Tic Tac Toe Logic | Win detection for 3x3 board. |
+| P197 | Minesweeper Board Generator | Places mines and counts neighbours. |
+| P198 | Image Pixel Processor Pattern | Grayscale and threshold pattern on pixel values. |
+| P199 | Fraud Network Graph Pattern | Finds accounts sharing phone/device. |
+| P200 | Capstone Batch2 Automation Suite | Menu combining Batch 2 highlights. |
+
+Learning path Batch 2: Week 5 P101-P125, Week 6 P126-P150, Week 7 P151-P175, Week 8 P176-P200.
 
 ## Learning path
 - Week 1: P001-P025 type every project yourself.
