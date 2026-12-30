@@ -22,6 +22,7 @@ automation in Excel with confidence.
 | `05_Sample_Project` | Complete sample project: UserForm button → select Excel/CSV → load, clean, summarise, advanced charts, conditional formatting, export report. Includes `sample_data.csv`. |
 | `06_Interview_QA` | 110 interview questions with answers, basic → very complex, plus cheat sheet. |
 | `07_Syntax_Reference` | **Descriptive syntax reference:** every keyword/statement/function explained — what it is, why use it, when use it, example, common mistake. Covers `Option Explicit`, `Dim`, `Sub`/`End Sub`, `Debug.Print` vs `Print #`, all control flow, operators, data types, built-in functions, Excel objects/events and errors. Includes `15_Syntax_Demos.bas` with 15 runnable demo Subs. **Expanded:** `03` full Excel object model (Application/Workbook/Worksheet/Range/Chart/Pivot/Table/Shape/Validation/Name/Sort/Filter), `04` all worksheet functions and formulas (VLOOKUP/XLOOKUP/INDEX-MATCH/SUMIFS, A1 vs R1C1, $ refs, structured references), `05` every UserForm control, `06` all constants/enums/error numbers, `07` ADODB/web/helper objects (Connection/Recordset/Command, XMLHTTP, HTMLDocument, FileSystemObject, Dictionary, RegExp), plus `16_Object_Model_Demos.bas` with 20 runnable demos. Start here if any single word of code confuses you. |
+| `08_Libraries_References` | **VBA libraries guide:** VBA has no pip — References are the libraries. `00_VBA_Libraries_Guide.md`: Tools > References step-by-step, early vs late binding, `CreateObject`/`GetObject`, ProgID table, MISSING reference fix, version and 32/64-bit issues, security, add-ins (.xlam), Power Query/Power Pivot/Office Scripts/Python in Excel, Python library → VBA equivalent table. `01_Libraries_Descriptive.md`: every library descriptively (Scripting Runtime, ADODB/ADOX, MSXML2, RegExp, Outlook, Word, PowerPoint, Access, Internet Controls legacy warning, WinHttp, Shell32/WScript.Shell, ADODB.Stream, MSForms, Solver/Analysis ToolPak, Office FileDialog, CDO, WMI) with reference name, ProgID, what/why/when, early + late examples, common mistakes. Plus `17_Libraries_Demos.bas` with 13 safe late-binding demos. |
 
 ## 2. Setup in Excel (do once)
 
@@ -63,6 +64,9 @@ automation in Excel with confidence.
 - **Week 2:** Modules 04–07 + UserForm guide. Arrays, Dictionary, strings, files, formatting. Build `frmMain`.
 - **Week 3:** Modules 08–10 + Sample Project. Pivot, charts, data analysis, error handling. Run the sample project end to end.
 - **Week 4:** Module 11–12, Web Scraping, SQL Server, Interview Q&A. Advanced topics, then revise Q&A aloud.
+- **Libraries (any week, 1 evening):** Read `08_Libraries_References/00_VBA_Libraries_Guide.md`
+  (early vs late binding until automatic), skim `01_Libraries_Descriptive.md`,
+  run each demo in `17_Libraries_Demos.bas`. Rule: develop early-bound, ship late-bound.
 
 Daily rule: 1 module, type code yourself, change values, break it, fix it.
 Interview rule: explain *what, why, example* for every answer.
