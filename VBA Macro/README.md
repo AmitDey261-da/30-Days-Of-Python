@@ -21,6 +21,7 @@ automation in Excel with confidence.
 | `04_SQL_Server` | SQL Server guide + `modSQLServer.bas`: ADODB connection, Recordset, Command, parameters, stored procedures, CRUD, transactions, bulk CSV import. |
 | `05_Sample_Project` | Complete sample project: UserForm button → select Excel/CSV → load, clean, summarise, advanced charts, conditional formatting, export report. Includes `sample_data.csv`. |
 | `06_Interview_QA` | 110 interview questions with answers, basic → very complex, plus cheat sheet. |
+| `07_Syntax_Reference` | **Descriptive syntax reference:** every keyword/statement/function explained — what it is, why use it, when use it, example, common mistake. Covers `Option Explicit`, `Dim`, `Sub`/`End Sub`, `Debug.Print` vs `Print #`, all control flow, operators, data types, built-in functions, Excel objects/events and errors. Includes `15_Syntax_Demos.bas` with 15 runnable demo Subs. Start here if any single word of code confuses you. |
 
 ## 2. Setup in Excel (do once)
 
@@ -55,6 +56,9 @@ automation in Excel with confidence.
 
 ## 4. Learning roadmap (4 weeks)
 
+- **Week 0 (syntax foundation):** Read `07_Syntax_Reference/00_Syntax_Reference_Guide.md`
+  and run each demo in `15_Syntax_Demos.bas` (F5, watch Immediate Window Ctrl+G).
+  Every word explained: `Option Explicit`, `Dim`, `Sub`, `End Sub`, `Print`, and all the rest.
 - **Week 1:** Modules 01–03. Variables, ranges, loops, conditions. Type every example.
 - **Week 2:** Modules 04–07 + UserForm guide. Arrays, Dictionary, strings, files, formatting. Build `frmMain`.
 - **Week 3:** Modules 08–10 + Sample Project. Pivot, charts, data analysis, error handling. Run the sample project end to end.
