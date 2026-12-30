@@ -12,6 +12,12 @@ For **Amit Dey**. Simple English. Every VBA syntax element explained:
 > - `01_Functions_Descriptive.md` — every built-in function, group by group
 > - `02_Operators_DataTypes_Descriptive.md` — operators, precedence, data types in deep detail
 > - `15_Syntax_Demos.bas` — runnable demo Subs for every syntax element; import and run one by one
+> - `03_Excel_Object_Model_Descriptive.md` — every Excel object/property/method: Application, Workbook, Worksheet, Range, Chart, PivotTable, Table, Shape, Validation, ConditionalFormatting, Name, Sort, Filter
+> - `04_WorksheetFunctions_And_Formulas.md` — every major worksheet function (lookup, SUMIFS, text, date, financial, statistical, logical), A1 vs R1C1, $ references, array formulas, structured references
+> - `05_UserForm_Controls_Descriptive.md` — every UserForm control with properties, methods, events
+> - `06_Constants_Enums_Errors.md` — all VBA/Excel/ADODB constants and enums, complete error-number table
+> - `07_ADODB_Web_Objects_Descriptive.md` — ADODB Connection/Recordset/Command, XMLHTTP/WinHttp, HTMLDocument, FileSystemObject, Dictionary, RegExp, Collection and helper objects
+> - `16_Object_Model_Demos.bas` — 20 runnable demos for the object model and helper objects
 
 ---
 
