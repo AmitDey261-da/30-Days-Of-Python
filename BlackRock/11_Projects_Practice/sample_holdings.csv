@@ -1,0 +1,6 @@
+portfolio,security,sector,country,asset_class,quantity,price,market_value,as_of_date
+P1,S1,Technology,US,Equity,5000,100,500000,2027-01-01
+P1,S2,Technology,US,Equity,6000,50,300000,2027-01-01
+P1,S3,Energy,IN,Equity,4000,50,200000,2027-01-01
+P2,S1,Technology,US,Equity,4000,100,400000,2027-01-01
+P2,S4,Finance,GB,Bond,24000,25,600000,2027-01-01
